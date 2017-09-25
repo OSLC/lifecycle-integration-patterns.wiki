@@ -12,4 +12,4 @@ First ideas and things to do before we launch the WG:
 * write a "howto create new patterns" guideline
 ...
 
-Contributors can use the Pattern Template as a guide to describe new patterns.
+Contributors can use the [[Pattern Template|pattern-template] as a guide to describe new patterns.
