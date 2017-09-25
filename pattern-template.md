@@ -2,9 +2,9 @@
 
 Contributors can use the fields in this template to describe lifecycle integration patterns. All patterns should have a Pattern ID, name, and description. Use additional fields as needed to describe your pattern. Not all fields will be applicable for all categories of patterns. The template is extensible and contributors can freely add new fields as needed.
 
-<pattern name>
+\<pattern name\>
 
-**PatternID:** <category#>.<sequ#>
+**PatternID:** \<category#\>.\<sequ#\>
 
 **Name:** <pattern name>
 
