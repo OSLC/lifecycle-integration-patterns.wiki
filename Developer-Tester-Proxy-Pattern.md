@@ -27,6 +27,8 @@ Contributors can use the fields in this template to describe lifecycle integrati
 
 **Related Information:** See blog post of Wesley Coelho and Rainer Ersch See blog post of Wesley Coelho and Rainer Ersch [“Debunking the OSLC link-only myth”](http://cloudcomputing.sys-con.com/node/4117562)
 
-**Diagram:** \<Include sketches to illustrate the pattern (picture image)\> name of the uploaded image
+**Diagram:**
+
+![](http://open-services.net/uploads/wiki/patterns.proxy.pic1.jpg)
 
 ![](http://res.cdn.sys-con.com/story/jul17/4117562/F1_468.png)
