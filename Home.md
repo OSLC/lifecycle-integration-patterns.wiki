@@ -15,3 +15,7 @@ First ideas and things to do before we launch the WG:
 # Pattern Template
 
 Use the [[Pattern Template|pattern-template]] as a guide to contribute your own patterns. All types of Lifecycle Integration Patterns are welcome including very high level business scenarios and highly detailed technical implementations. We will use the category field in the pattern template to organize and group patterns that are at a similar level of detail. If a lifecycle integration pattern is helpful for your organization, contribute it to the list of patterns so that others can benefit from it and to drive further discussion and evolution of the specifications.
+
+# Pattern Catalog
+
+1 [Proxy Pattern for Developer - Tester Collaboration|developer-tester-proxy-pattern]
