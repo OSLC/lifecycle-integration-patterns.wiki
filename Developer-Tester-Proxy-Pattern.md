@@ -19,12 +19,12 @@ Contributors can use the fields in this template to describe lifecycle integrati
 
 **Systems of Record:** Agile Project Management System, Quality Management System
 
-**Key Artifacts:** \<What are the artifacts in each system of record that are used by the stakeholders and relevant for the collaboration across tools? E.g. Defect, Story, Test, Part, etc. \>
+**Key Artifacts:** Story, Requirement, Test Case, Defect
 
-**Link to related patterns:** Proxy1 Pattern
+**Link to related patterns:** N/A
 
-**Example:** \<description of an example\>
+**Example:** When a Requirements Baseline is released (has reached a certain majority) in the Requirements Repository, a set of proxy objects for this baseline with just ID, short description and link back to the requirement could be created in the Quality Management Repository to allow a tester to relate the test cases to. This enables the use the build in functions of the QM tool (e.g. coverage report) as well as a trace across the repository for other tool spanning reports and collaborations.
 
-**Related Information:** \<title of related information> <http link to related information 2\>
+**Related Information:** See blog post of Wesley Coelho and Rainer Ersch See blog post of Wesley Coelho and Rainer Ersch [“Debunking the OSLC link-only myth”](http://cloudcomputing.sys-con.com/node/4117562)
 
 **Diagram:** \<Include sketches to illustrate the pattern (picture image)\> name of the uploaded image
