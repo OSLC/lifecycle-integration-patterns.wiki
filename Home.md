@@ -18,4 +18,4 @@ Use the [[Pattern Template|pattern-template]] as a guide to contribute your own 
 
 # Pattern Catalog
 
-1 [Proxy Pattern for Developer - Tester Collaboration|developer-tester-proxy-pattern]
+1 [[Proxy Pattern for Developer - Tester Collaboration|developer-tester-proxy-pattern]]
