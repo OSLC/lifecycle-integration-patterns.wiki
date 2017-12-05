@@ -1,6 +1,6 @@
 # Welcome to the Lifecycle Integration Patterns Working Group
 
-This group will collect and describe typical and useful patterns to apply OLSC for Lifecycle collaboration. The goal is to build a comprehensive library of patterns over time.
+This group will collect and describe typical and useful patterns to apply OSLC for Lifecycle collaboration. The goal is to build a comprehensive library of patterns over time.
 
 All users of OSLC are invited to propose and contribute additional patterns.
 
