@@ -48,10 +48,6 @@ A secondary challenge will be in how to simplify the authorization and licensing
 * Electrical components linked to logical design blocks or an electrical schematic could be linked to an IBD.
 * Component requirements in DOORS to component design in Capital
 
-**Related patterns:** N/A
-
-**Example:** \<description of an example\>
-
 **Integration Solution:** 
 
 General variants of this could apply to various Programs depending on the needs.
@@ -65,9 +61,5 @@ Use OSLC where possible for direct integration between tools where OSLC is suppo
 **Business Outcome:** 
 
 Supports transition from document-based environment to an Enterprise Digital Thread ultimately improving quality of products, efficiency in development processes and reduction in needless data replication.
-
-**Related Information:** 
-
-**Diagram:** 
 
 
