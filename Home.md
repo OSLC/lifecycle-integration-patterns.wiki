@@ -21,3 +21,5 @@ Use the [[Pattern Template|pattern-template]] as a guide to contribute your own 
 1 [[Proxy Pattern for Developer - Tester Collaboration|developer-tester-proxy-pattern]]
 
 2 [[Design Alternative Traceability|design-alternative-traceability-pattern]]
+
+3 [[Engineering Change Impact Traceability|engineering-change-impact-traceability-pattern]]
