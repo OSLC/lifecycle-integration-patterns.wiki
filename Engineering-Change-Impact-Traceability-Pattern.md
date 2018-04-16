@@ -54,9 +54,11 @@ General variants of this could apply to various Programs depending on the needs.
 
 ![](https://raw.githubusercontent.com/OSLC/lifecycle-integration-patterns/master/Engineering%20Traceability.png)
 
-**Alternate Solutions:** 
+**Alternate Solutions & Discussion:** 
 
 Use OSLC where possible for direct integration between tools where OSLC is supported on both ends of the toolchain.  Supplement with use of simple hyperlinks between tools to connect tool artifacts possibly with custom interfaces.   All options at the moment center on keeping the source data in the original authoring tools.  Not currently considering single tool or federated data or copy/sync options.
+
+Point-to-point access to related data artifacts across disparate repositories offers immediate benefits not previously available without OSLC. However, a holistic integration approach is desirable with the capability to report across all products, view all relationships, and analyze the data programatically, e.g. change impacts. Furthermore, there is a need to manage the configuration of a system as a whole, including managing links appropriately not just between two artifacts, but between the correct version/variant of those artifacts. To achieve this, it's necessary to build additional functionality around OSLC, or use an existing centralized "manager" or "hub" solution (Such as ContextSDM or RELM).  
 
 **Business Outcome:** 
 
