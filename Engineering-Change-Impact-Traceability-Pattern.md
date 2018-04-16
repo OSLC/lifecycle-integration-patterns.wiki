@@ -56,7 +56,7 @@ A secondary challenge will be in how to simplify the authorization and licensing
 
 General variants of this could apply to various Programs depending on the needs.
 
-
+![](lifecycle-integration-patterns/Engineering Traceability.png)
 
 **Alternate Solutions:** 
 
