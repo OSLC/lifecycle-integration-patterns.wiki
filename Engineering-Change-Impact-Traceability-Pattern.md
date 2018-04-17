@@ -4,7 +4,7 @@
 
 **Name:** Engineering Change Impact Traceability Pattern
 
-**Category:** “Business Scenario”
+**Category:** Business Scenario
 
 **Creation Date:** April 15, 2018
 
