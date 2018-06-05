@@ -3,15 +3,15 @@
 Contributors can use the fields in this template to describe lifecycle integration patterns. All patterns should have a Pattern ID, name, and description. Use additional fields as needed to describe your pattern. Not all fields will be applicable for all categories of patterns. The template is extensible and contributors can freely add new fields as needed.
 
 
-**PatternID:** \<category#\>.\<sequ#\>
+**PatternID:** 100.004
 
-**Name:** \<pattern name\>
+**Name:** Knowledge Graph Pattern
 
-**Category:** \<category name. Categories are yet to be defined. Currently we anticipate “Business Scenario” patterns and lower level “Implementation” patterns that are can be combined to address integration needs.\>
+**Category:** Extract-Transform-Load Pattern
 
-**Creation Date:** \<date\>
+**Creation Date:** June 5, 2018
 
-**Creators:** \<creator1 name\>, \<creator2 name\>
+**Creators:** Axel Reichwein
 
 **Description:** \<description of the pattern (500 chars max). For Business Scenarios, include the business problem and business outcome of applying this pattern.\>
 
