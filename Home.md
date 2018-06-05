@@ -23,3 +23,6 @@ Use the [[Pattern Template|pattern-template]] as a guide to contribute your own 
 2 [[Design Alternative Traceability|design-alternative-traceability-pattern]]
 
 3 [[Engineering Change Impact Traceability|engineering-change-impact-traceability-pattern]]
+
+4 [[Knowledge Graph|Knowledge-Graph-Pattern]]
+
