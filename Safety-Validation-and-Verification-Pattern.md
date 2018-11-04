@@ -19,8 +19,6 @@
 
 Link to related patterns: [Knowledge Graph Pattern](https://github.com/OSLC/lifecycle-integration-patterns/wiki/Knowledge-Graph-Pattern), [Engineering Change Impact Traceability Pattern](https://github.com/OSLC/lifecycle-integration-patterns/wiki/Engineering-Change-Impact-Traceability-Pattern)
 
-**Example:** \<description of an example\>
-
 **Integration Solution:** Implement OSLC Adapters for each relevant system so that the artifacts can be accessed and referenced in a standard way. Implement a centralized hub that manages the checklists and applies them to requirements extracted from third-party systems. Use proxy objects in the hub to normalize the data formats across systems. The hub manages the links between requirements, checklists, and the supporting artifacts for each checklist item. Navigate OSLC links to access more detailed information in each system of record. 
 
 **Diagram:**
