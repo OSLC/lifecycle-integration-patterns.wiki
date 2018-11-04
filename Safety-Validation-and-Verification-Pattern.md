@@ -24,3 +24,5 @@ Link to related patterns: Proxy1 Pattern
 
 **Diagram:**
 
+[Validation and Verification Pattern](https://github.com/OSLC/lifecycle-integration-patterns/blob/master/Validation%20Verification%20Pattern.png)
+
