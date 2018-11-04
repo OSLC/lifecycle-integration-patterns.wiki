@@ -9,7 +9,7 @@
 
 **Creators:** \<creator1 name\>, \<creator2 name\>
 
-**Description:** \<description of the pattern (500 chars max). For Business Scenarios, include the business problem and business outcome of applying this pattern.\>
+**Description:** For safety critical systems it's necessary for each requirement to be validated against a checklist. Satisfying each checklist item may require traceability to supporting artifacts that may be found in a variety of tools.
 
 **Stakeholder Roles:** Program Manager, System Engineering Team, Requirements Engineers, Test Engineers, Fault Tree experts
 
@@ -21,6 +21,7 @@ Link to related patterns: [Knowledge Graph Pattern](https://github.com/OSLC/life
 
 **Example:** \<description of an example\>
 
+**Integration Solution:** Implement OSLC Adapters for each relevant system so that the artifacts can be accessed and referenced in a standard way. Implement a centralized hub that manages the checklists and applies them to requirements extracted from third-party systems. Use proxy objects in the hub to normalize the data formats across systems. The hub manages the links between requirements, checklists, and the supporting artifacts for each checklist item. Navigate OSLC links to access more detailed information in each system of record. 
 
 **Diagram:**
 
