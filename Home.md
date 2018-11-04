@@ -26,3 +26,5 @@ Use the [[Pattern Template|pattern-template]] as a guide to contribute your own 
 
 4 [[Knowledge Graph|Knowledge-Graph-Pattern]]
 
+5 [[Safety Validation & Verification|validation-verification-pattern]]
+
